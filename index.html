@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Poker Club</title>
+<link rel="stylesheet" href="css/style.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script></head><body>
+<p id="banner" hidden></p>
+<main id="home"><h1>♠ Poker Club</h1>
+<input id="name" maxlength="14" placeholder="Votre pseudo">
+<select id="avatar" aria-label="Avatar"><option>🙂</option><option>🦊</option><option>🐯</option><option>🐸</option><option>👑</option><option>🤠</option></select>
+<input id="code" maxlength="5" placeholder="Code du salon"><button id="join" class="gold">Rejoindre une partie</button>
+<details><summary>Réglages de l’hôte</summary>
+<label>Mode<select id="mode"><option value="cash">Cash game</option><option value="tournoi">Tournoi</option></select></label>
+<label>Joueurs max<input id="max" type="number" value="8"></label><label>Tapis de départ<input id="stack" type="number" value="1000"></label>
+<label>Grosse blind<input id="bb" type="number" value="20"></label><label>Minutes par niveau (tournoi)<input id="every" type="number" step="any" value="8"></label><label>Hausse des blinds (×)<input id="mult" type="number" step="any" value="2"></label><label>Réflexion des bots (s)<input id="delay" type="number" step="any" value="1.5"></label><label>Chat activé<input id="talk" type="checkbox" checked></label>
+<label>Secondes par tour<input id="think" type="number" value="30"></label>
+
+<label>Remplir avec des bots<input id="fill" type="checkbox"></label></details>
+<button id="create">Créer une partie</button><details><summary>Statistiques et historique</summary><p id="stats"></p><div id="history"></div></details></main>
+<main id="game" hidden><header><span id="info"></span><button id="copy">Copier le code</button><button id="chatbtn">💬</button><button id="mute">🔊</button><button id="leave">Quitter</button></header>
+<section id="table"><div id="center"><div id="pot"></div><div id="board"></div><div id="msg"></div><div id="clock"></div></div><div id="seats"></div></section>
+<p id="watchers"></p><nav id="host"><select id="level"><option value="">Au hasard</option><option>Débutant</option><option>Prudent</option><option>Agressif</option><option>Stratège</option><option>Imprévisible</option></select><button id="bot">Ajouter un bot</button><button id="deal" class="gold">Distribuer</button><select id="heir" aria-label="Nouvel hôte"></select><button id="transfer">Céder l’hôte</button></nav>
+<nav id="actions" hidden><button id="fold">Se coucher</button><button id="call" class="gold"></button><input id="amount" type="range"><button id="raise"></button></nav>
+<aside id="chat" hidden><div id="log"></div><div id="emojis"><button>👏</button><button>😂</button><button>😮</button><button>😎</button></div><input id="text" maxlength="200" placeholder="Message"><button id="send">Envoyer</button></aside></main>
+<script src="js/engine.js"></script><script src="js/game.js"></script></body></html>
