@@ -1,0 +1,21 @@
+{
+  "name": "Poker Royale",
+  "short_name": "Poker",
+  "description": "Texas Hold'em privé entre amis, avec un code de salon.",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080405",
+  "theme_color": "#2b030c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Créer une partie", "url": "./?a=creer", "icons": [{ "src": "shortcut-creer.png", "sizes": "96x96", "type": "image/png" }] },
+    { "name": "Rejoindre avec un code", "url": "./?a=rejoindre", "icons": [{ "src": "shortcut-rejoindre.png", "sizes": "96x96", "type": "image/png" }] }
+  ]
+}
